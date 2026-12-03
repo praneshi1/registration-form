@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration form</title>
+<style>
+input::placeholder{
+ color:black;
+ opacity:1;
+}
+label{
+text-decoration: underline;
+text-underline-offset:4px;
+color:darkorange;
+border-color:black;
+-webkit-text-stroke: 0.25px black;
+}
+input[type="submit"],
+input[type="reset"]{
+   background: linear-gradient(135deg, violet,orange);
+   padding: 10px 24px;
+   font-size: 13px;
+   font-weight:bold;
+   border-radius:16px;
+   font-family:"Bahnschrift","Segoe UI",sans-serif;
+   }
+input[type="submit"]:hover,
+input[type="reset"]:hover{
+   background-color: white;
+}
+</style>
+</head>
+<body style="background:linear-gradient(135deg, violet, pink,orange);min-height:100vh">
+<div style="text-align:center">
+<h2 style="font-family:Courier New,monospace ;text-align:center;text-decoration:underline">REGISTRATION FORM</h2>
+</div>
+<br><br>
+<form style="background:white;padding:30px 40px;border-radius:16px;width:fit-content;margin:0 auto;box-shadow:0 8px 20px rgba(0,0,0,0.25)">
+<div style="text-align:center">
+<label>FULL NAME:</label>
+<input type="text" name="full name" placeholder="Enter your name"style="border-radius:12px;background-color:violet;border:2px solid black">
+<br><br><br>
+<label>EMAIL:</label>
+<input type="email" name="email" placeholder="Enter your email"style="border-radius:12px;background-color:violet;border:2px solid black">
+<br><br><br>
+<label>PASSWORD:</label>
+<input type="password" name="password" placeholder="Enter your password"style="border-radius:12px;background-color:violet;border:2px solid black">
+<br><br><br>
+<label>DATE OF BIRTH:</label>
+<input type="date" name="dob" placeholder="Enter your DOB"style="border-radius:12px;background-color:violet;border:2px solid black">
+<br><br><br>
+<label>GENDER:</label>
+<input type="radio" name="gender" value="Male">Male
+<input type="radio" name="gender" value="Female">Female
+<input type="radio" name="gender" value="Other">Other
+<br><br><br>
+<label>PHONE NUMBER:</label>
+<input type="tel" name="phone" placeholder="Enter your phone number"style="border-radius:12px;background-color:violet;border:2px solid black">
+<br><br><br>
+<input type="submit" value="Register">
+<input type="reset" value="Clear">
+<br><br><br>
+</div>
+</form>
+</body>
+</html>
+
+
+
+
+
